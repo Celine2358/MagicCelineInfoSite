@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Magic Celine Information</title>
+    <meta name="description" content="매직 셀리느(Magic Celine) 베타 업데이트 및 패치 노트 정보 페이지" />
+
+    <link rel="icon" type="image/png" href="celineIcon.png" />
+    <link rel="stylesheet" href="celine.css" />
+    <script src="celine.js" defer></script>
+  </head>
+
+  <body>
+    <div class="layout">
+      <!-- 오른쪽 메뉴 -->
+      <aside class="sidebar" aria-label="우측 메뉴">
+        <div class="sidebarTitle">MENU</div>
+
+        <nav class="menu" aria-label="메뉴 목록">
+          <button id="btnUpdate" class="menuBtn isActive" type="button">업데이트</button>
+          <button class="menuBtn" type="button" disabled>준비중</button>
+          <button class="menuBtn" type="button" disabled>준비중</button>
+          <button class="menuBtn" type="button" disabled>준비중</button>
+          <button class="menuBtn" type="button" disabled>준비중</button>
+          <button class="menuBtn" type="button" disabled>준비중</button>
+        </nav>
+
+        <div class="sidebarHint">
+          * 지금은 "업데이트"만 동작해요.
+        </div>
+      </aside>
+
+      <!-- 메인 -->
+      <div class="content">
+        <header class="top">
+          <div class="brand">
+            <img class="brandIcon" src="celineIcon.png" alt="Magic Celine 아이콘" />
+            <div class="brandText">
+              <h1 class="title">매직 셀리느 Beta</h1>
+              <div class="subtitle">Magic Celine Information</div>
+            </div>
+          </div>
+        </header>
+
+        <main class="main">
+          <article class="card">
+            <h2 class="cardTitle">Beta 0.9.0 → 0.9.1 패치 노트</h2>
+            <div class="divider" role="separator" aria-hidden="true"></div>
+
+            <!-- 게임 개선 -->
+            <section class="section">
+              <h3 class="sectionTitle">게임 개선 사항</h3>
+              <ul class="bullet">
+                <li>프롤로그 씬에 이야기 스킵(Skip) 기능이 추가됩니다. 상단의 SKIP 버튼으로 가능합니다.</li>
+                <li>아이템, 장비 등 UI의 툴팁이 특정 해상도에서 무한히 깜빡이던 오류가 수정됩니다.</li>
+                <li>버프 아이템 사용 후 종료하고 다시 시작할 때, 지속시간이 비정상 적용되던 오류가 수정됩니다.</li>
+                <li>이동의 서 오브젝트에 다가가면 특정 레벨까지 사용법이 출력됩니다.</li>
+                <li>1차 전직(노비스)이 지연된 레벨에 따라 스킬 포인트 소급 기능이 추가됩니다.</li>
+              </ul>
+              <div class="callout">
+                <div class="calloutTitle">예시</div>
+                <div class="calloutBody">
+                  1차 전직 조건 10레벨보다 높은 12레벨에 전직 퀘스트 완료 시 → 스킬 포인트 2 소급 지급
+                </div>
+              </div>
+            </section>
+
+            <!-- 성장 -->
+            <section class="section">
+              <h3 class="sectionTitle">성장 개선</h3>
+              <ul class="bullet">
+                <li>Lv1 → Lv10 총 경험치 요구량 약 23.6% 감소</li>
+                <li>Lv11 → Lv20 총 경험치 요구량 약 29.6% 감소</li>
+                <li>Lv21 → Lv30 총 경험치 요구량 약 48% 감소</li>
+              </ul>
+            </section>
+
+            <!-- 캐릭터 -->
+            <section class="section">
+              <h3 class="sectionTitle">캐릭터 개선 사항</h3>
+              <ul class="bullet">
+                <li>카논/레인의 중력 영향 10% 증가 (중력 스케일 1.0 → 1.1)</li>
+                <li>카논/레인의 기본 점프력 4.9 → 5.0</li>
+                <li>카논/레인의 기본 방어 효율 약 11% 증가</li>
+                <li>DEX(회피율 상승)의 효율 소폭 상승</li>
+                <li>텔레포트 이동 딜레이 약 18% 단축</li>
+              </ul>
+              <div class="callout">
+                <div class="calloutTitle">개발자 의견</div>
+                <div class="calloutBody">좀 더 현실감 있는 점프와 물리 법칙을 위한 개선 작업입니다.</div>
+              </div>
+            </section>
+
+            <!-- 카논 -->
+            <section class="section">
+              <h3 class="sectionTitle" style="color: #CD853F">땅의 마법사 카논 (Canon)</h3>
+
+              <h4 class="subTitle">변경 사항</h4>
+              <ul class="bullet">
+                <li>생성된 바위 조각 감지 범위: X축 약 35%, Y축 약 33% 증가</li>
+                <li><b>스킬: 스털렉타이트</b> → 발사체 스킬 속성 추가</li>
+                <li><b>스킬: 돌개바람</b> → 바위 조각과 만나 강화되는 모래바람의 추가 피해 변경</li>
+              </ul>
+
+              <div class="tableWrap" role="region" aria-label="돌개바람/모래바람 추가 피해 표" tabindex="0">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>레벨</th>
+                      <th>변경 전 (기본 + 추가)</th>
+                      <th>변경 후 (기본 + 추가)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>1</td><td>200 + 58</td><td>200 + 60</td></tr>
+                    <tr><td>2</td><td>205 + 66</td><td>205 + 69</td></tr>
+                    <tr><td>3</td><td>210 + 74</td><td>210 + 78</td></tr>
+                    <tr><td>4</td><td>215 + 82</td><td>215 + 87</td></tr>
+                    <tr><td>5</td><td>220 + 90</td><td>220 + 96</td></tr>
+                    <tr><td>6</td><td>225 + 98</td><td>225 + 105</td></tr>
+                    <tr><td>7</td><td>230 + 106</td><td>230 + 114</td></tr>
+                    <tr><td>8</td><td>235 + 114</td><td>235 + 123</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="callout">
+                <div class="calloutTitle">개발자 의견</div>
+                <div class="calloutBody">
+                  마법 조각 감지 범위가 부족하다고 판단해 대폭 확장했습니다. 또한 땅 마법의 컨셉에 맞게
+                  주력 땅 마법은 발사체 속성을 가져야 한다고 생각합니다.
+                </div>
+              </div>
+            </section>
+
+            <!-- 레인 -->
+            <section class="section">
+              <h3 class="sectionTitle" style="color: #1E90FF">물의 마법사 레인 (Rain)</h3>
+
+              <h4 class="subTitle">변경 사항</h4>
+              <ul class="bullet">
+                <li>마법 이슬 충전 MP 소모량: 최대 MP의 1% + 16 → 최대 MP의 1% + 12</li>
+              </ul>
+
+              <div class="callout">
+                <div class="calloutTitle">개발자 의견</div>
+                <div class="calloutBody">
+                  물의 마법의 원천인 마법 이슬을 관리하는 데 MP 부담을 줄이기 위한 선조치입니다.
+                </div>
+              </div>
+
+              <h4 class="subTitle">스킬: 이슬 보호막</h4>
+              <div class="tableWrap" role="region" aria-label="이슬 보호막 표" tabindex="0">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>레벨</th>
+                      <th>지속(전)</th>
+                      <th>지속(후)</th>
+                      <th>이슬 소모(전)</th>
+                      <th>이슬 소모(후)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>1</td><td>15</td><td>16</td><td>60</td><td>50</td></tr>
+                    <tr><td>2</td><td>16</td><td>18</td><td>60</td><td>48</td></tr>
+                    <tr><td>3</td><td>17</td><td>20</td><td>60</td><td>46</td></tr>
+                    <tr><td>4</td><td>18</td><td>22</td><td>55</td><td>44</td></tr>
+                    <tr><td>5</td><td>19</td><td>24</td><td>55</td><td>42</td></tr>
+                    <tr><td>6</td><td>20</td><td>26</td><td>50</td><td>40</td></tr>
+                    <tr><td>7</td><td>21</td><td>28</td><td>50</td><td>38</td></tr>
+                    <tr><td>8</td><td>22</td><td>30</td><td>50</td><td>35</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h4 class="subTitle">스킬: 물의 분노</h4>
+              <div class="tableWrap" role="region" aria-label="물의 분노 표" tabindex="0">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>레벨</th>
+                      <th>쿨타임(전)</th>
+                      <th>쿨타임(후)</th>
+                      <th>이슬 소모(전)</th>
+                      <th>이슬 소모(후)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>1</td><td>60</td><td>60</td><td>110</td><td>80</td></tr>
+                    <tr><td>2</td><td>58</td><td>57</td><td>108</td><td>78</td></tr>
+                    <tr><td>3</td><td>56</td><td>54</td><td>106</td><td>76</td></tr>
+                    <tr><td>4</td><td>54</td><td>51</td><td>104</td><td>74</td></tr>
+                    <tr><td>5</td><td>52</td><td>48</td><td>102</td><td>72</td></tr>
+                    <tr><td>6</td><td>50</td><td>45</td><td>100</td><td>70</td></tr>
+                    <tr><td>7</td><td>50</td><td>42</td><td>100</td><td>70</td></tr>
+                    <tr><td>8</td><td>50</td><td>40</td><td>100</td><td>70</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <ul class="bullet">
+                <li>초과 이슬 10마다 증가 피해량: 5%p → 7%p</li>
+              </ul>
+
+              <div class="callout">
+                <div class="calloutTitle">개발자 의견</div>
+                <div class="calloutBody">
+                  물의 분노는 노비스 레인의 "마법 이슬을 사용한 일격 마법" 컨셉입니다. 그에 맞는 강력함과
+                  사용 주기를 완화했습니다.
+                </div>
+              </div>
+
+              <h4 class="subTitle">오류 수정</h4>
+              <ul class="bullet">
+                <li>마법 이슬이 2배 충전되던 오류 수정</li>
+              </ul>
+            </section>
+
+            <!-- 아이템 -->
+            <section class="section">
+              <h3 class="sectionTitle">아이템 개선 사항</h3>
+              <ul class="bullet">
+                <li>Lv.13 금속 메이스(둔기) 공격력 23 → 24</li>
+                <li>Lv.20 태양 스태프(스태프) 마력 35 → 37, 발사체 추가 데미지 +5% 속성 추가</li>
+              </ul>
+
+              <div class="callout">
+                <div class="calloutTitle">개발자 의견</div>
+                <div class="calloutBody">
+                  둔기 빌드의 선택지를 넓히고, 태양 스태프는 레이드 보스 드롭 최상위 무기인 만큼
+                  이후 업데이트에서도 쓸 만한 스펙으로 조정했습니다.
+                </div>
+              </div>
+            </section>
+
+            <!-- 몬스터 -->
+            <section class="section">
+              <h3 class="sectionTitle">몬스터 변경 사항</h3>
+
+              <h4 class="subTitle">경험치 변경 (일부 일반 몬스터)</h4>
+              <div class="tableWrap" role="region" aria-label="일반 몬스터 경험치 변경 표" tabindex="0">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>몬스터</th>
+                      <th>변경 전</th>
+                      <th>변경 후</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>솔트렘</td><td>57</td><td>60</td></tr>
+                    <tr><td>산의 유령</td><td>63</td><td>66</td></tr>
+                    <tr><td>푸른 수정 코어</td><td>75</td><td>79</td></tr>
+                    <tr><td>백색거인</td><td>82</td><td>88</td></tr>
+                    <tr><td>음습한 숲의 영혼</td><td>83</td><td>90</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h4 class="subTitle">시야 로직 변경</h4>
+              <ul class="bullet">
+                <li>마나 정령, 솔트렘, 푸른 수정 코어, 백색거인, 음습한 숲의 영혼: 상하 시야 약 50% 감소</li>
+              </ul>
+
+              <h4 class="subTitle">보스 록타스: 전령의 기운 (기운량/감소량)</h4>
+              <div class="tableWrap" role="region" aria-label="전령의 기운 변경 표" tabindex="0">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>난이도</th>
+                      <th>전령의 기운량</th>
+                      <th>마력 장판 감소</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>록타스(노말)</td><td>20 → 25</td><td>-20 → -15</td></tr>
+                    <tr><td>록타스(하드)</td><td>11 → 17</td><td>-25 → -20</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h4 class="subTitle">능력치 조정 요약</h4>
+              <ul class="bullet">
+                <li>푸른 수정 코어: 마법탄 피해 배율 약 4% 감소</li>
+                <li>백색거인: 화염 공격 피해 배율 약 5% 감소</li>
+                <li>변이 마나 정령(스페셜): 경험치 173 → 415</li>
+                <li>록타스(보스) 경험치: 스토리 1450 → 1800, 노말 4225 → 5300, 하드 10540 → 16900</li>
+                <li>변이 마나 정령(스페셜) 속성 저항: 땅/물 30% → 25%</li>
+                <li>록타스(보스) HP: 노말 5500 → 5000, 하드 20000 → 16000</li>
+                <li>록타스(보스) 속성 저항: 스토리/노말 땅+물 40% → 30%, 하드 땅 50% → 40%, 물 45% → 35%</li>
+              </ul>
+
+              <div class="callout">
+                <div class="calloutTitle">개발자 의견</div>
+                <div class="calloutBody">
+                  레벨 20까지의 성장 체감을 개선하고, 하드 록타스의 진입/클리어 난이도를 현실적으로 조정했습니다.
+                  "첫 레이드 보스에게 최상위 가치가 꼭 필요하진 않다"는 판단으로 조정이 진행되었습니다.
+                </div>
+              </div>
+            </section>
+          </article>
+
+          <footer class="footer">
+            © Magic Celine Beta Patch Notes
+          </footer>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
